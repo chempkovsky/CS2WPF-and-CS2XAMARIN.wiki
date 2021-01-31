@@ -179,6 +179,7 @@ This presentation explains how to create projects **for the client and server si
     - Add NuGet Package Reference
         - Newtonsoft.Json
     - to project:
+        - CommonServicesPrismModule
         - ModelServicesPrismModule
 - Step #12:
     - Open the “WpfDemo” solution
@@ -186,10 +187,16 @@ This presentation explains how to create projects **for the client and server si
         - AutoCompleteTextBox (https://github.com/quicoli/WPF-AutoComplete-TextBox)
     - to project:
         - ModelServicesPrismModule
-
-
-
-
+- Step #13:
+    - set output folder: "..\PrismDemoApp\bin\Debug\"
+    - for projects:
+        - FeatureServicesPrismModule
+        - ModelServicesPrismModule
+        - CommonInterfacesClassLibrary
+        - CommonServicesPrismModule
+        - CommonWpfCustomControlLibrary
+        - CommonWpfUserControlLibrary
+        - ModelInterfacesClassLibrary
 
 ## Creating C# projects for the Server side.
 - CS2WPF is solution level tool. So, let's create four projects, one for each type of object (**Only for cross-project demonstration**):
