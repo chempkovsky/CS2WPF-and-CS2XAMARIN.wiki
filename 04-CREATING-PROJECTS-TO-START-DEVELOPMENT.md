@@ -8,6 +8,189 @@ This presentation explains how to create projects **for the client and server si
 
      `C:\Development\WpfDemo`
 
+## Creating C# projects for the Client side.
+#### Creating Blank Solution.
+  - Run Visual Studio
+  - Click File/New/Project menu item
+  - In the dialog select “**Blank Solution**” and click “next”
+  - Enter “WpfDemo” for the Solution name
+  - Select “C:\Development\” for the location
+  - Click “Create”
+#### Creating "ServerProjects" Solution folder.
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click the solution node and select “Add/New Solution Folder”-menu item
+  - name the folder as "ServerProjects"
+#### Creating "ClientProjects" Solution folder.
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click the solution node and select “Add/New Solution Folder”-menu item
+  - name the folder as "ClientProjects"
+#### Creating "ClientProjects/Shared" Solution folder.
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ClientProjects"-folder of the solution node and select “Add New Project”-menu item
+  - name the folder as "Shared"
+#### Creating "ClientProjects/Models" Solution folder.
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ClientProjects"-folder of the solution node and select “Add New Project”-menu item
+  - name the folder as "Models"
+#### Creating C# project for Common Interfaces (Client side).
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ClientProjects/Shared"-folder of the solution node and select “Add New Project”-menu item
+  - In the dialog select “**Class library (.Net Framework)**” and click “next”
+  - Enter “CommonInterfacesClassLibrary” for the Project name
+  - Click “Create”
+#### Creating C# project for Common Wpf Custom Controls (Client side).
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ClientProjects/Shared"-folder of the solution node and select “Add New Project”-menu item
+  - In the dialog select “**Wpf custom control library (Net Framework)**” and click “next”
+  - Enter “CommonWpfCustomControlLibrary” for the Project name
+  - Click “Create”
+#### Creating C# project for Common Wpf User Controls (Client side).
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ClientProjects/Shared"-folder of the solution node and select “Add New Project”-menu item
+  - In the dialog select “**Wpf User control library (Net Framework)**” and click “next”
+  - Enter “CommonWpfUserControlLibrary” for the Project name
+  - Click “Create”
+#### Creating C# project for Common Services Prism Module (Client side).
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ClientProjects/Shared"-folder of the solution node and select “Add New Project”-menu item
+  - In the dialog select “**Prism module (Wpf)**” and click “next”
+  - Enter “CommonServicesPrismModule” for the Project name
+  - Click “Create”
+#### Creating C# project for Model Interfaces (Client side).
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ClientProjects/Shared"-folder of the solution node and select “Add New Project”-menu item
+  - In the dialog select “**Class library (.Net Framework)**” and click “next”
+  - Enter “ModelInterfacesClassLibrary” for the Project name
+  - Click “Create”
+#### Creating C# project for Model Services Prism Module (Client side).
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ClientProjects/Models"-folder of the solution node and select “Add New Project”-menu item
+  - In the dialog select “**Prism module (Wpf)**” and click “next”
+  - Enter “ModelServicesPrismModule” for the Project name
+  - Click “Create”
+#### Creating C# project for Feature Services Prism Module (Client side).
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ClientProjects/Models"-folder of the solution node and select “Add New Project”-menu item
+  - In the dialog select “**Prism module (Wpf)**” and click “next”
+  - Enter “FeatureServicesPrismModule” for the Project name
+  - Click “Create”
+#### Creating C# project for Prism Demo App (Client side).
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ClientProjects"-folder of the solution node and select “Add New Project”-menu item
+  - In the dialog select “**Prism blank app (Wpf)**” and click “next”
+  - Enter “PrismDemoApp” for the Project name
+  - Click “Create”
+  - "Prism Project Wizard"-dialog will be shown
+  - Select "Unity" and click "Create project"-button
+## PREPARATION STEPS AFTER CREATING PROJECTS (Client side).
+- Step #1:
+    - Run Visual Studio 2019
+    - Open the “WpfDemo” solution, which is located in the folder:
+        - C:\Development\WpfDemo
+    - Remove "Class1.cs" from each project:
+    - CommonInterfacesClassLibrary
+    - ModelInterfacesClassLibrary
+- Step #2:
+    - Run Visual Studio 2019
+    - Open the “WpfDemo” solution, which is located in the folder:
+        - C:\Development\WpfDemo
+    - Remove "ViewModels" and "Views" folders from each project:
+    - FeatureServicesPrismModule
+    - ModelServicesPrismModule
+    - CommonServicesPrismModule
+- Step #3:
+    - Run Visual Studio 2019
+    - Open the “WpfDemo” solution, which is located in the folder:
+        - C:\Development\WpfDemo
+    - Remove "CustomControl1.cs" from project:
+    - CommonWpfCustomControlLibrary
+- Step #4:
+    - Run Visual Studio 2019
+    - Open the “WpfDemo” solution, which is located in the folder:
+        - C:\Development\WpfDemo
+    - In the "Themes/Generic.xaml"-file of "CommonWpfCustomControlLibrary"-project remove Style definition of CustomControl1.cs
+- Step #5:
+    - Run Visual Studio 2019
+    - Open the “WpfDemo” solution, which is located in the folder:
+        - C:\Development\WpfDemo
+    - Remove "UserControl1.xaml" from project:
+    - CommonWpfUserControlLibrary
+- Step #6:
+    - Open the “WpfDemo” solution
+    - Add reference to
+        - System.ComponentModel.DataAnnotations
+    - to each project:
+        - ModelServicesPrismModule
+        - CommonInterfacesClassLibrary
+        - CommonServicesPrismModule
+        - ModelInterfacesClassLibrary
+- Step #7:
+    - Open the “WpfDemo” solution
+    - Add reference to projects
+        - CommonInterfacesClassLibrary
+    - to each project:
+        - FeatureServicesPrismModule
+        - ModelServicesPrismModule
+        - CommonServicesPrismModule
+        - CommonWpfCustomControlLibrary
+        - CommonWpfUserControlLibrary
+        - PrismDemoApp
+- Step #8:
+    - Open the “WpfDemo” solution
+    - Add reference to projects
+        - CommonWpfCustomControlLibrary
+    - to each project:
+        - CommonWpfUserControlLibrary
+        - FeatureServicesPrismModule
+        - ModelServicesPrismModule
+        - CommonServicesPrismModule
+        - PrismDemoApp
+- Step #9:
+    - Open the “WpfDemo” solution
+    - Add reference to projects
+        - CommonWpfUserControlLibrary
+    - to each project:
+        - FeatureServicesPrismModule
+        - ModelServicesPrismModule
+        - CommonServicesPrismModule
+        - PrismDemoApp
+- Step #10:
+    - Open the “WpfDemo” solution
+    - Add reference to projects
+        - ModelInterfacesClassLibrary
+    - to each project:
+        - FeatureServicesPrismModule
+        - ModelServicesPrismModule
+        - PrismDemoApp
+- Step #11:
+    - Open the “WpfDemo” solution
+    - Add NuGet Package Reference
+        - Newtonsoft.Json
+    - to project:
+        - ModelServicesPrismModule
+- Step #12:
+    - Open the “WpfDemo” solution
+    - Add NuGet Package Reference
+        - AutoCompleteTextBox (https://github.com/quicoli/WPF-AutoComplete-TextBox)
+    - to project:
+        - ModelServicesPrismModule
+
+
+
+
+
 ## Creating C# projects for the Server side.
 - CS2WPF is solution level tool. So, let's create four projects, one for each type of object (**Only for cross-project demonstration**):
   - Dm01Entity for Entities Framework Entity classes
@@ -42,24 +225,25 @@ This presentation explains how to create projects **for the client and server si
 #### Creating C# project for Entity Framework Dbcontext classes (Server side).
 - Dm02Context for Entity Framework dbcontext classes:
   - Run Visual Studio
-  - Open “DemoLit” solution
-  - In the Solution Explorer right-click the solution node and select “Add/New Project”-menu item
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ServerProjects"-folder of the solution node and select “Add New Project”-menu item
   - In the dialog select “**Class library (.Net Framework)**” and click “next”
   - Enter “Dm02Context” for the Project name
   - Click “Create”
 #### Creating C# project for Views(or ViewModels) classes (Server side).
 - Dm03Views for for Views (or ViewModels) :
   - Run Visual Studio
-  - Open “DemoLit” solution
-  - In the Solution Explorer right-click the solution node and select “Add/New Project”-menu item
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ServerProjects"-folder of the solution node and select “Add New Project”-menu item
+  - In the dialog select “**Class library (.Net Framework)**” and click “next”
   - In the dialog select “Class library (.Net Framework)” and click “next”
   - Enter “Dm03Views” for the Project name
   - Click “Create”
 #### Creating C# projects for Web-Api services (Server side).
 - Dm04WebApp for Web-Api services:
   - Run Visual Studio
-  - Open “DemoLit” solution
-  - In the Solution Explorer right-click the solution node and select “Add/New Project”-menu item
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ServerProjects"-folder of the solution node and select “Add New Project”-menu item
   - In the dialog select “Asp.Net Web Application (.Net Framework)” and click “next”
   - Enter “Dm04WebApp” for the Project name
   - Click “Create”
@@ -72,23 +256,23 @@ This presentation explains how to create projects **for the client and server si
 ## PREPARATION STEPS AFTER CREATING PROJECTS
 - Step #1:
     - Run Visual Studio 2019
-    - Open the “DemoLit” solution, which is located in the folder:
-        - C:\Development\Demo\DemoLit
+    - Open the “WpfDemo” solution, which is located in the folder:
+        - C:\Development\WpfDemo
     - Remove "Class1.cs" from each project:
     - Dm01Entity
     - Dm02Context
     - Dm03Views
 - Step #3:
     - Run Visual Studio 2019
-    - Open the “DemoLit” solution, which is located in the folder:
-        - C:\Development\Demo\DemoLit
+    - Open the “WpfDemo” solution, which is located in the folder:
+        - C:\Development\WpfDemo
     - Add “Literature” folder to each project:
         - Dm01Entity
         - Dm02Context
         - Dm03Views
 
 - Step #4:
-    - Open the “DemoLit” solution
+    - Open the “WpfDemo” solution
     - Add reference to
         - System.ComponentModel.DataAnnotations
     - to each project:
@@ -96,7 +280,7 @@ This presentation explains how to create projects **for the client and server si
         - Dm02Context
         - Dm03Views
 - Step #5:
-    - Open the “DemoLit” solution
+    - Open the “WpfDemo” solution
     - For Dm02Context project add the following NuGet package:
         - EntityFramework
     - For Dm03Views project add the following NuGet package:
@@ -104,7 +288,7 @@ This presentation explains how to create projects **for the client and server si
     - For Dm04WebApp project add the following NuGet package:
         - Microsoft.AspNet.WebApi.Cors
 - Step #6:
-    - Open the “DemoLit” solution
+    - Open the “WpfDemo” solution
     - In Dm04WebApp project open file:
         - App_Start\WebApiConfig.cs
         - Add “using”:
