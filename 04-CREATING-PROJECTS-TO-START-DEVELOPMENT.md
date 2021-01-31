@@ -6,7 +6,7 @@ This presentation explains how to create projects **for the client and server si
 - Let's start by organizing folders:
   - **Suppose**, the root folder name for all projects will be
 
-     `C:\Development\Demo`
+     `C:\Development\WpfDemo`
 
 ## Creating C# projects for the Server side.
 - CS2WPF is solution level tool. So, let's create four projects, one for each type of object (**Only for cross-project demonstration**):
@@ -14,13 +14,33 @@ This presentation explains how to create projects **for the client and server si
   - Dm02Context for Entities Framework DB Context Classes
   - Dm03Views for Views (or ViewModels)
   - Dm04WebApp for Web-Api services
+#### Creating Blank Solution.
+  - Run Visual Studio
+  - Click File/New/Project menu item
+  - In the dialog select “**Blank Solution**” and click “next”
+  - Enter “WpfDemo” for the Solution name
+  - Select “C:\Development\” for the location
+  - Click “Create”
+#### Creating "ServerProjects" Solution folder.
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click the solution node and select “Add/New Solution Folder”-menu item
+  - name the folder as "ServerProjects"
+#### Creating "ClientProjects" Solution folder.
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click the solution node and select “Add/New Solution Folder”-menu item
+  - name the folder as "ClientProjects"
 #### Creating C# project for Entity classes (Server side).
+  - Run Visual Studio
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ServerProjects"-folder of the solution node and select “Add/New Solution Folder”-menu item
 - Dm01Entity for Entities Framework Entity classes:
   - Run Visual Studio
   - Click File/New/Project menu item
   - In the dialog select “**Class library (.Net Framework)**” and click “next”
   - Enter “Dm01Entity” for the Project name
-  - Select “C:\Development\Demo\” for the location
+  - Select “C:\Development\WpfDemo\” for the location
   - Enter “DemoLit” for the solution name
   - Click “Create”
 #### Creating C# project for Entity Framework Dbcontext classes (Server side).
