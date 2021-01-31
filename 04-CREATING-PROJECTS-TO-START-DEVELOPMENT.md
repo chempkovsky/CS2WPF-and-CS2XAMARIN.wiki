@@ -32,16 +32,12 @@ This presentation explains how to create projects **for the client and server si
   - In the Solution Explorer right-click the solution node and select “Add/New Solution Folder”-menu item
   - name the folder as "ClientProjects"
 #### Creating C# project for Entity classes (Server side).
-  - Run Visual Studio
-  - Open “WpfDemo” solution
-  - In the Solution Explorer right-click "ServerProjects"-folder of the solution node and select “Add/New Solution Folder”-menu item
 - Dm01Entity for Entities Framework Entity classes:
   - Run Visual Studio
-  - Click File/New/Project menu item
+  - Open “WpfDemo” solution
+  - In the Solution Explorer right-click "ServerProjects"-folder of the solution node and select “Add New Project”-menu item
   - In the dialog select “**Class library (.Net Framework)**” and click “next”
   - Enter “Dm01Entity” for the Project name
-  - Select “C:\Development\WpfDemo\” for the location
-  - Enter “DemoLit” for the solution name
   - Click “Create”
 #### Creating C# project for Entity Framework Dbcontext classes (Server side).
 - Dm02Context for Entity Framework dbcontext classes:
