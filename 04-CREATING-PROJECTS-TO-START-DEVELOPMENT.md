@@ -198,6 +198,12 @@ This presentation explains how to create projects **for the client and server si
         - CommonWpfCustomControlLibrary
         - CommonWpfUserControlLibrary
         - ModelInterfacesClassLibrary
+- Step #14:
+    - Open the “WpfDemo” solution
+    - Add reference to
+        - PresentationCore
+    - to each project:
+        - CommonInterfacesClassLibrary
 
 ## Creating C# projects for the Server side.
 - CS2WPF is solution level tool. So, let's create four projects, one for each type of object (**Only for cross-project demonstration**):
