@@ -179,6 +179,7 @@ This presentation explains how to create projects **for the client and server si
     - Add NuGet Package Reference
         - Newtonsoft.Json
     - to project:
+        - CommonInterfacesClassLibrary
         - CommonServicesPrismModule
         - ModelServicesPrismModule
 - Step #12:
