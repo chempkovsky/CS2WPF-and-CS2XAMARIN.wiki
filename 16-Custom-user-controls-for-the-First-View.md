@@ -96,3 +96,75 @@
 - Note #2:
     - Sform and Eform are the basic forms with all the user interface logic for the given View.
     - Other forms are wrappers for these two.
+- Under ModelServicesPrismModule-project
+  - open the file "Literature/LitGenre/LitGenreViewService.cs" and follow the instruction at the beginning of the file:
+```java
+/*
+    In the file of IModule-class of the project for the current service the following lines of code must be inserted:
+        public void RegisterTypes(IContainerRegistry containerRegistry)
+        {
+            ...
+            containerRegistry.Register<ILitGenreViewService, LitGenreViewService>();
+            ...
+        }
+*/
+```
+- Under ModelServicesPrismModule-project
+  - open the file "Literature/LitGenre/ViewModels/LitGenreViewSformViewModel.cs" and follow the instruction at the beginning of the file
+  - open the file "Literature/LitGenre/ViewModels/LitGenreViewSdlgViewModel.cs" and follow the instruction at the beginning of the file
+  - open the file "Literature/LitGenre/ViewModels/LitGenreViewEformViewModel.cs" and follow the instruction at the beginning of the file
+  - open the file "Literature/LitGenre/ViewModels/LitGenreViewEformViewModel.cs" and follow the instruction at the beginning of the file
+  - open the file "Literature/LitGenre/ViewModels/LitGenreViewLformViewModel.cs" and follow the instruction at the beginning of the file
+  - open the file "Literature/LitGenre/ViewModels/LitGenreViewLformViewModel.cs" and follow the instruction at the beginning of the file
+- Under ModelServicesPrismModule-project add the following lines of code into RegisterTypes()-method of the ModelServicesPrismModuleModule.cs follows
+```java
+            // temporaty declaration for test only
+            containerRegistry.RegisterForNavigation<LitGenreViewLformUserControl, LitGenreViewLformViewModel>("LitGenreViewLformUserControl");
+```
+- Under ModelServicesPrismModule-project the RegisterTypes()-method of the ModelServicesPrismModuleModule.cs becomes as follows
+```java
+        public void RegisterTypes(IContainerRegistry containerRegistry)
+        {
+            containerRegistry.Register<ILitGenreViewService, LitGenreViewService>();
+            // According to requirements of the "LitGenreViewSformViewModel.cs"-file of "ModelServicesPrismModule"-project. 
+            ViewModelLocationProvider.Register<LitGenreViewSformUserControl, LitGenreViewSformViewModel>();
+            // According to requirements of the "LitGenreViewSformViewModel.cs"-file of "ModelServicesPrismModule"-project. 
+            containerRegistry.Register<UserControl, LitGenreViewSformUserControl>("LitGenreViewSformUserControl");
+            // According to requirements of the "LitGenreViewSdlgViewModel.cs"-file of "ModelServicesPrismModule"-project. 
+            containerRegistry.RegisterDialog<LitGenreViewSdlgUserControl, LitGenreViewSdlgViewModel>("LitGenreViewSdlgViewModel");
+            // According to requirements of the "LitGenreViewEformViewModel.cs"-file of "ModelServicesPrismModule"-project. 
+            ViewModelLocationProvider.Register<LitGenreViewEformUserControl, LitGenreViewEformViewModel>();
+            // According to requirements of the "LitGenreViewEformViewModel.cs"-file of "ModelServicesPrismModule"-project. 
+            containerRegistry.Register<UserControl, LitGenreViewEformUserControl>("LitGenreViewEformUserControl");
+            // According to requirements of the "LitGenreViewEdlgViewModel.cs"-file of "ModelServicesPrismModule"-project. 
+            containerRegistry.RegisterDialog<LitGenreViewEdlgUserControl, LitGenreViewEdlgViewModel>("LitGenreViewEdlgViewModel");
+            // According to requirements of the "LitGenreViewLformViewModel.cs"-file of "ModelServicesPrismModule"-project. 
+            ViewModelLocationProvider.Register<LitGenreViewLformUserControl, LitGenreViewLformViewModel>();
+            // According to requirements of the "LitGenreViewLformViewModel.cs"-file of "ModelServicesPrismModule"-project. 
+            containerRegistry.Register<UserControl, LitGenreViewLformUserControl>("LitGenreViewLformUserControl");
+            // According to requirements of the "LitGenreViewLdlgViewModel.cs"-file of "ModelServicesPrismModule"-project. 
+            containerRegistry.RegisterDialog<LitGenreViewLdlgUserControl, LitGenreViewLdlgViewModel>("LitGenreViewLdlgViewModel");
+
+
+            // temporaty declaration for test only
+            containerRegistry.RegisterForNavigation<LitGenreViewLformUserControl, LitGenreViewLformViewModel>("LitGenreViewLformUserControl");
+        }
+```
+- Open "ViewModels\MainWindowViewModel.cs"-file of the PrismDemoApp-project
+- Modify _MainMenu variable as shown
+```java
+IEnumerable<IWebServiceFilterMenuInterface> _MainMenu = new ObservableCollection<IWebServiceFilterMenuInterface>()
+{
+  new WebServiceFilterMenuViewModel() { Id = "000", Caption="Home", IconName="Home",  IconColor="Primary", Data="HomeUserControl", Command=RoutedCommandExt.MainMenuCommand},
+  new WebServiceFilterMenuViewModel() { Id = "001", Caption="LitGenre Lform", IconName="TableRefresh",  IconColor="Primary", Data="LitGenreViewLformUserControl", Command=RoutedCommandExt.MainMenuCommand},
+};
+```
+- rebuild 
+  - ModelInterfacesClassLibrary
+  - ModelServicesPrismModule
+  - PrismDemoApp
+- run Dm04WebApp
+- run PrismDemoApp
+- In the app click "LitGenre Lform"-menu item and add a pair of records
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img1009.png)
