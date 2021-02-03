@@ -26,11 +26,73 @@
 - To Generate C# classes for the first View
     - Run Visual Studio and Open “WpfDemo” solution
     - Under ModelInterfacesClassLibrary-project create folder 
-        - /lit-genre-view
-        - services/lit-genre-view
-    - Right Click
-        - src/components/lit-genre-view
-    - And select “Add/JavaScript Wizard” menu item to open the Wizard dialog
+        - Literature/LitGenre
+    - Right Click the folder
+        - Literature/LitGenre
+    - And select “Wpf Forms Wizard” menu item to open the Wizard dialog
 
 - Note:
     - On the first page of the dialog the destination folder is shown. The destination folder is the folder in which the generated file will be saved.
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img1004.png)
+
+    - Click “Next”-button
+
+- On the second page of the dialog the developer should select existing DbContext file. Select:
+    - Dm02Context (project)
+    - LitDbContext (context)
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img1005.png)
+
+    - Click “Next”-button
+
+- On the third page of the dialog the developer should select the View. Select:
+    - “LitGenreView“. 
+- In the left panel select “UI List Properties” node and check Shown for both:
+    - GenreId
+    - GenreName
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img1006.png)
+
+- In the left panel of the same page of the dialog select “UI Form Properties” node and check Shown for both properties. Set “InputType” as it is shown on the slide. 
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img1007.png)
+
+    - Click “Next”-button
+
+- On the fourth page click  “batch processing”-button. “Batch actions” dialog will be shown.
+    - Select “01100-Intefaces.json”
+    - Click “Start”-button
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img1008.png)
+
+    - Close both dialogs
+
+- Under ModelServicesPrismModule-project create folder 
+    - Literature/LitGenre
+    - Right Click the folder
+        - Literature/LitGenre
+    - And select “Wpf Forms Wizard” menu item to open the Wizard dialog
+    - Repeat all the steps until the “Batch Actions” dialog box appears.
+    - Note:
+        - The developer should not define again
+            - “UI List Properties”
+            - “UI Form Properties”
+        - All settings were saved during the first batch.
+- In “Batch actions” dialog
+    - Select **“01400-ApiService.json”**
+      - Click “Start”-button
+    - Select **“01420-SForm.json”**
+      - Click “Start”-button
+    - Select **“01500-Eform.json”**
+      - Click “Start”-button
+    - Select **“01600-Lform.json”**
+      - Click “Start”-button
+    - Close both dialogs
+- Note #1:
+    - Sform is a search form for the given View
+    - Eform is an Edit form for the given View
+    - Lform is a wrapper for the two forms above.
+- Note #2:
+    - Sform and Eform are the basic forms with all the user interface logic for the given View.
+    - Other forms are wrappers for these two.
