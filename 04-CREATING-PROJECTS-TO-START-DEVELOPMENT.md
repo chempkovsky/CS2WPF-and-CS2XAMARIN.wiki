@@ -182,6 +182,7 @@ This presentation explains how to create projects **for the client and server si
         - CommonInterfacesClassLibrary
         - CommonServicesPrismModule
         - ModelServicesPrismModule
+        - ModelInterfacesClassLibrary
 - Step #12:
     - Open the “WpfDemo” solution
     - Add NuGet Package Reference
