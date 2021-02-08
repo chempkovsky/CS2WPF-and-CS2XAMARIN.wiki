@@ -41,4 +41,5 @@ Let's continue with Edition
 ````
 ### Note:
 - we are going to define entity with Composite Primary Key on a pair of fields **(Iso3, Iso2)**
+
 **It's highly recommended not to use [key] attribute**. Use Fluent Api instead. CS2WPF wizards trust FluentApi more than [key] attribute.
