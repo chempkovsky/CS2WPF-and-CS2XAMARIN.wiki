@@ -57,7 +57,7 @@
 
 - In the left panel of the same page of the dialog select “UI Form Properties” node and check Shown for both properties. Set “InputType” as it is shown on the slide. 
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki041s03.png)
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki041s03.png)
 
     - Click “Next”-button
 
