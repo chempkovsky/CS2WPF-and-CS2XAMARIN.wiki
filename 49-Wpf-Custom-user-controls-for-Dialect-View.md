@@ -273,7 +273,7 @@ IEnumerable<IWebServiceFilterMenuInterface> _MainMenu = new ObservableCollection
   - PrismDemoApp
 - run Dm04WebApp
 - run PrismDemoApp
-- In the app click "LitEdition Lform"-menu item and add a pair of records
+- In the app click "LitDialect Lform"-menu item and add a pair of records
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki049s04.png)
 
