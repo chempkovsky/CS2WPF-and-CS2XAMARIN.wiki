@@ -1,5 +1,5 @@
 - To modify Edit-form for Dialect View
-    - Run Visual Studio and Open “CS2WPF” solution
+    - Run Visual Studio and Open “WpfDemo” solution
     - Right Click
         - Literature/LitDialect of "ModelServicesPrismModule"-project
     - And select “Wpf Forms Wizard” menu item to open the Wizard dialog
