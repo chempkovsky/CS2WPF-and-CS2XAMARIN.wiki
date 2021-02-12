@@ -3,7 +3,7 @@
 - and the set of View’s properties that 
   - will be used for sorting.
 - To Generate Web Api service
-    - Run Visual Studio and Open “DmLit” solution
+    - Run Visual Studio and Open “WpfDemo” solution
     - Right Click “Controllers”-folder of the “Dm04WebApp”-project and select “WebApiServices Wizard” menu item to open the Wizard dialog
 
 - Note:
