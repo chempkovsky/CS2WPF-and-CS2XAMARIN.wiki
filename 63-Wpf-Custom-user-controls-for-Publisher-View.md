@@ -153,7 +153,7 @@ Having "DbHelpers"-class we add four additional lines of code
 - In the left panel of the same page of the dialog select “UI Form Properties” node and check "New Line" as it is shown on the slide. 
 - Set “InputType” as it is shown on the slide. 
 
-![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki063s02.png)
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki063s03.png)
 
     - Click “Next”-button
 
