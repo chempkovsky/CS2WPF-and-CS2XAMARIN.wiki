@@ -193,7 +193,7 @@ Having "DbHelpers"-class we add four additional lines of code
     - Sform and Eform are the basic forms with all the user interface logic for the given View.
     - Other forms are wrappers for these two.
 - Under ModelServicesPrismModule-project
-  - open the file "Literature/LitPublisher/LitDialectViewService.cs" and follow the instruction at the beginning of the file:
+  - open the file "Literature/LitPublisher/LitPublisherViewService.cs" and follow the instruction at the beginning of the file:
 ```java
 /*
     In the file of IModule-class of the project for the current service the following lines of code must be inserted:
@@ -214,8 +214,8 @@ Having "DbHelpers"-class we add four additional lines of code
   - open the file "Literature/LitPublisher/ViewModels/LitPublisherViewLformViewModel.cs" and follow the instruction at the beginning of the file
 - Under ModelServicesPrismModule-project add the following lines of code into RegisterTypes()-method of the ModelServicesPrismModuleModule.cs
 ```java
-            // temporaty declaration for test only
-            containerRegistry.RegisterForNavigation<LitDialectViewLformUserControl, LitDialectViewLformViewModel>("LitDialectViewLformUserControl");
+     // temporaty declaration for test only
+     containerRegistry.RegisterForNavigation<LitPublisherViewLformUserControl, LitPublisherViewLformViewModel>("LitPublisherViewLformUserControl");
 ```
 - Under ModelServicesPrismModule-project the RegisterTypes()-method of the ModelServicesPrismModuleModule.cs becomes as follows
 ```java
@@ -248,6 +248,7 @@ Having "DbHelpers"-class we add four additional lines of code
             containerRegistry.RegisterForNavigation<LitCountryViewLformUserControl, LitCountryViewLformViewModel>("LitCountryViewLformUserControl");
             containerRegistry.RegisterForNavigation<LitLanguageViewLformUserControl, LitLanguageViewLformViewModel>("LitLanguageViewLformUserControl");
             containerRegistry.RegisterForNavigation<LitDialectViewLformUserControl, LitDialectViewLformViewModel>("LitDialectViewLformUserControl");
+            containerRegistry.RegisterForNavigation<LitPublisherViewLformUserControl, LitPublisherViewLformViewModel>("LitPublisherViewLformUserControl");
         }
 ```
 - Open "ViewModels\MainWindowViewModel.cs"-file of the PrismDemoApp-project
@@ -261,7 +262,7 @@ IEnumerable<IWebServiceFilterMenuInterface> _MainMenu = new ObservableCollection
   new WebServiceFilterMenuViewModel() { Id = "001", Caption="Country Lform", IconName="TableRefresh",  IconColor="Primary", Data="LitCountryViewLformUserControl", Command=RoutedCommandExt.MainMenuCommand},
   new WebServiceFilterMenuViewModel() { Id = "001", Caption="Language Lform", IconName="TableRefresh",  IconColor="Primary", Data="LitLanguageViewLformUserControl", Command=RoutedCommandExt.MainMenuCommand},
   new WebServiceFilterMenuViewModel() { Id = "001", Caption="Dialect Lform", IconName="TableRefresh",  IconColor="Primary", Data="LitDialectViewLformUserControl", Command=RoutedCommandExt.MainMenuCommand},
-
+  new WebServiceFilterMenuViewModel() { Id = "001", Caption="Publisher Lform", IconName="TableRefresh",  IconColor="Primary", Data="LitPublisherViewLformUserControl", Command=RoutedCommandExt.MainMenuCommand},
 };
 ```
 - rebuild 
