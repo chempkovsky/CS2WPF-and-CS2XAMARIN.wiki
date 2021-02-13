@@ -1,7 +1,7 @@
 - Note: Identity issue
-  - Since PublisherId is an Identity field we set InputType New=ReadOnly 
-  - On the other hand PublisherId is a required field. It means PublisherId should be deffined before sending to the Backend.
-  - To make sure that PublisherId is defined with a default value open the file:
+  - Since ManuscriptId is an Identity field we set InputType New=ReadOnly 
+  - On the other hand ManuscriptId is a required field. It means ManuscriptId should be defined before sending to the Backend.
+  - To make sure that ManuscriptId is defined with a default value open the file:
 
 `Literature\LitManuscript\ViewModels\LitManuscriptViewEformViewModel.cs` of ModelServicesPrismModule-project
 
