@@ -117,7 +117,7 @@ to define third one-to-many (optional-to-many) relation click "Next"-button
     - select "OneToCollection.Net.cs.t4"
     - click "Create(Modify)"-button
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki091s10.png)
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki091s10.png)
 
 It will add Fluent Api definition of the foreign key.
 ```csharp
