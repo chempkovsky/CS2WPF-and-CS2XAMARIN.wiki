@@ -186,6 +186,7 @@ Failed to create constraint or index.
     .WithMany(m => m.Manuscripts)
     .HasForeignKey(d => d.DialectIdRef).WillCascadeOnDelete(false);
 ```
+     ".WillCascadeOnDelete(false)" added to the definition 
 
 - To Generate C# classes for the Manuscript View
     - Run Visual Studio and Open “WpfDemo” solution
@@ -221,7 +222,7 @@ Failed to create constraint or index.
 - In the left panel of the same page of the dialog select “UI Form Properties” node and check "New Line" as it is shown on the slide. 
 - Set “InputType” as it is shown on the slide. 
 
-![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki083s02.png)
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki083s03.png)
 
     - Click “Next”-button
 
@@ -344,4 +345,8 @@ IEnumerable<IWebServiceFilterMenuInterface> _MainMenu = new ObservableCollection
   - PrismDemoApp
 - run Dm04WebApp
 - run PrismDemoApp
-- In the app click "Manuscript Lform"-menu item and add a pair of records
+- At first: in the app click "Author Lform"-menu item and add a pair of records
+- At second: In the app click "Manuscript Lform"-menu item and add a pair of records
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki083s04.png)
+
