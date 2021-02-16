@@ -16,3 +16,47 @@ Please consult 12,13,14 and 15 articles to clarify how to use "ContextLevelBatch
   - `PrismDemoApp\Views\MainWindow.xaml' application component which has global menu item
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0A4s01.png)
+
+
+### Bearer Token usage note:
+`CommonServicesPrismModule\AppGlblSettingsSrvc\AppGlblSettingsService.cs`-service is available to any generated component and service. For instance:
+````javasccript
+    public class LitCountryViewService: ILitCountryViewService
+    {
+        protected IAppGlblSettingsService appGlblSettings = null;
+        protected string serviceUrl = null;
+        protected HttpClient client = null;
+        public LitCountryViewService(IAppGlblSettingsService agstt) {
+            this.appGlblSettings = agstt;
+            this.serviceUrl = this.appGlblSettings.GetWebApiPrefix("LitCountryView") + "litcountryviewwebapi";
+            this.client = this.appGlblSettings.Client;
+        }
+````
+
+On the other hand, AppGlblSettingsService resets "Authorization" after each login and logout operation:
+````javasccript
+public dynamic AuthInfo
+        {
+            get
+            {
+                return _AuthInfo;
+            }
+            set
+            {
+                if(_AuthInfo != value)
+                {
+                    _AuthInfo = value;
+                    if(_AuthInfo == null)
+                    {
+                        Client.DefaultRequestHeaders.Authorization = null;
+                    } else if ((AuthInfo.token_type == null) || (AuthInfo.access_token == null))
+                    {
+                        Client.DefaultRequestHeaders.Authorization = null;
+                    } else
+                    {
+                        Client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue(AuthInfo.token_type, AuthInfo.access_token);
+                    }
+                }
+            }
+        }
+````
