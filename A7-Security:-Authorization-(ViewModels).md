@@ -63,9 +63,6 @@ How to find aspnetchckdbcontext.json-file was described above in this article.
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img03rm17.png)
 
 - Step 10: On the tenth page, click "Save"-button. Two new files have been created for the DbModelsClassLibrary-project. DO NOT CLOSE THE WIZARD. Click "Next"-button.
-
-![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img03rm18.png)
-
 - Step 11: We are on the third page again. select "DbEntitiesClassLibrary"-project and "aspnetmodel"-entity and click "Next"-button.
 - Step 12: Repeat steps 5-11 for the "aspnetmodel"-entity. Two new files have been created for the DbModelsClassLibrary-project. DO NOT CLOSE THE WIZARD. Click "Next"-button.
 - Step 13: We are on the third page again. select "DbEntitiesClassLibrary"-project and "aspnetrole"-entity and click "Next"-button.
