@@ -120,12 +120,12 @@ Having "DbHelpers"-class we add four additional lines of code
         MessageBox.Show("The data was inserted.", "Done", MessageBoxButton.OK, MessageBoxImage.Information);
 
 ```
-- To Generate C# classes for the Dialect View
+- To Generate C# classes for the Publisher View
     - Run Visual Studio and Open “WpfDemo” solution
     - Under ModelInterfacesClassLibrary-project create folder 
-        - Literature/LitDialect
+        - Literature/LitPublisher
     - Right Click the folder
-        - Literature/LitDialect
+        - Literature/LitPublisher
     - And select “Wpf Forms Wizard” menu item to open the Wizard dialog
 
 - Note:
