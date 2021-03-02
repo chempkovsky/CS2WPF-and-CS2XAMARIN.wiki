@@ -56,3 +56,28 @@ Instead of adding all security components into Navbar we define a pair of Featur
 - On the sixth page 
   - Click "Save"-button
   - Click "Next"-button
+
+![DB structure](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B3s07.png)
+
+- You are On the third page again
+  - click Next-button
+
+![DB structure](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B3s04.png)
+
+- On the fourth page 
+  - Select "30102-FtrUserControl.xaml" 
+  - Click Next-button
+
+![DB structure](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B3s08.png)
+
+- On the fifth page 
+  - Select "FtrUserControl.xaml.t4" 
+  - Click "Next"-button
+
+![DB structure](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B3s09.png)
+
+- On the sixth page 
+  - Click "Save"-button
+  - close the dialog
+
+![DB structure](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B3s10.png)
