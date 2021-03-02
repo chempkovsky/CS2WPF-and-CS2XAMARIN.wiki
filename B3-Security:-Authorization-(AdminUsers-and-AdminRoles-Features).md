@@ -143,8 +143,6 @@ As a result, the following lines of code will be added to the body of "RegisterT
 - here is a result
  
 ## AdminUsers Feature
-
-## AdminUsers Feature
 - Create `asp\AdminUsers\UserControls`-subfolder under `FeatureServicesPrismModule`-project
 - Create `asp\AdminUsers\ViewModels`-subfolder under `FeatureServicesPrismModule`-project
 - Repeat the steps described above to create AdminUsers Feature
