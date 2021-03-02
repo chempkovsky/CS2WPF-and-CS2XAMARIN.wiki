@@ -49,4 +49,3 @@
   - For EmpRole-Role check all dashboards
   - Click Save button when you checked all checkboxes for EmpRole-Role
 
-![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8s08.png)
