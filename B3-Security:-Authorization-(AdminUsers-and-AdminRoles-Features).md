@@ -152,5 +152,36 @@ As a result, the following lines of code will be added to the body of "RegisterT
   - aspnetroleView  (01598-LformUserControl.xaml)
   - aspnetuserView  (01598-LformUserControl.xaml)
   - aspnetuserView  (02122-O2mMaskUserControl.xaml)
+  - aspnetuserView  (01698-O2mUserControl.xaml)
+  - aspnetuserrolesView  (01598-LformUserControl.xaml)
 
 ![DB structure](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B3s17.png)
+
+open "AdminUsersFtrViewModel.cs"-file and follow the instructions
+
+![DB structure](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B3s18.png)
+
+As a result, the following lines of code will be added to the body of "RegisterTypes"-method of "FeatureServicesPrismModuleModule.cs"-file
+````csharp
+        public void RegisterTypes(IContainerRegistry containerRegistry)
+        {
+            ... 
+            // According to requirements of the "AdminUsersFtrViewModel.cs"-file of "FeatureServicesPrismModule"-project. 
+            containerRegistry.RegisterForNavigation<AdminUsersFtrUserControl, AdminUsersFtrViewModel>("AdminUsersFtrUserControl");
+         }
+````
+- Open "MainWindowViewModel.cs"-file and add one line to the definition of "_MainMenu"-var
+````csharp
+        IEnumerable<IWebServiceFilterMenuInterface> _MainMenu = new ObservableCollection<IWebServiceFilterMenuInterface>()
+        {
+          ...
+          new WebServiceFilterMenuViewModel() { Id = "001", Caption = "AdminUsers Feature", IconName = "TableRefresh",  IconColor = "Primary", Data = "AdminUsersFtrUserControl", Command = RoutedCommandExt.MainMenuCommand},
+
+        }
+````
+- run Dm04WebApp-app
+- run PrismDemoApp-app
+- click "AdminUsers Feature"-navigation menu
+- here is a result
+
+![DB structure](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B3s19.png)
