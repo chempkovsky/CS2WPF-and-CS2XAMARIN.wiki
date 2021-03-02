@@ -285,6 +285,12 @@ As a result, in the "ModelServicesPrismModuleModule.cs"-file the following lines
             containerRegistry.Register<UserControl, AspnetuserViewEformUserControl>("AspnetuserViewEformUserControl");
             // According to requirements of the "AspnetuserViewEdlgViewModel.cs"-file of "ModelServicesPrismModule"-project. 
             containerRegistry.RegisterDialog<AspnetuserViewEdlgUserControl, AspnetuserViewEdlgViewModel>("AspnetuserViewEdlgViewModel");
+            // According to requirements of the "AspnetuserViewO2mViewModel.cs"-file of "ModelServicesPrismModule"-project. 
+            ViewModelLocationProvider.Register<AspnetuserViewO2mUserControl, AspnetuserViewO2mViewModel>();
+            // According to requirements of the "AspnetuserViewO2mViewModel.cs"-file of "ModelServicesPrismModule"-project. 
+            containerRegistry.Register<UserControl, AspnetuserViewO2mUserControl>("AspnetuserViewO2mUserControl");
+            // According to requirements of the "AspnetuserViewO2mViewModel.cs"-file of "ModelServicesPrismModule"-project. 
+            containerRegistry.RegisterForNavigation<AspnetuserViewO2mUserControl, AspnetuserViewO2mViewModel>("AspnetuserViewO2mUserControl");
 
         }
 ````
