@@ -6,7 +6,7 @@ In "A7 Security: Authorization (ViewModels)"-article It was described of how to 
 - Open the “WpfDemo” solution, which is located in the folder:
   - C:\Development\WpfDemo
 
-#### Step #1 Interfaces:
+### Step #1 Interfaces:
 - Right click `root`-node of ModelInterfacesClassLibrary-project 
   - Open Wpf Forms Wizard
 
@@ -44,7 +44,7 @@ Close 'Batch Actions' dialog and close Wpf Forms Wizard. Here is a result:
 
 ![DB structure](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B1s05.png)
 
-#### Step #2 Classes:
+### Step #2 Classes:
 - Right click `root`-node of ModelServicesPrismModule-project 
   - Open Wpf Forms Wizard
 
@@ -107,6 +107,34 @@ Close 'Batch Actions' dialog and close Wpf Forms Wizard. Here is a result:
 
 ![DB structure](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B1s11.png)
 
-Here is a result:
+Close 'Batch Actions' dialog and close Wpf Forms Wizard. Here is a result:
 
 ![DB structure](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B1s12.png)
+
+### Step #3 dependency injection:
+#### dependency injection of Services:
+Open each file for all nested folders under "services/asp"-folder of ModelServicesPrismModule-project and follow the instructions at the beginning of the file:
+
+![DB structure](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B1s13.png)
+
+As a result, in the "ModelServicesPrismModuleModule.cs"-file the following lines of code will be added to the body of "RegisterTypes(IContainerRegistry containerRegistry)"-method:
+
+````csharp
+        public void RegisterTypes(IContainerRegistry containerRegistry)
+        {
+            ...
+            // asp
+            containerRegistry.Register<IAspnetdashboardViewService, AspnetdashboardViewService>();
+            containerRegistry.Register<IAspnetdashboardViewServiceCopyPermission, AspnetdashboardViewServiceCopyPermission>();
+            containerRegistry.Register<IAspnetmodelViewService, AspnetmodelViewService>();
+            containerRegistry.Register<IAspnetmodelViewServiceCopyPermission, AspnetmodelViewServiceCopyPermission>();
+            containerRegistry.Register<IAspnetrolemaskViewService, AspnetrolemaskViewService>();
+            containerRegistry.Register<IAspnetroleViewService, AspnetroleViewService>();
+            containerRegistry.Register<IAspnetusermaskViewService, AspnetusermaskViewService>();
+            containerRegistry.Register<IAspnetusermaskViewServicePermission, AspnetusermaskViewServicePermission>();
+            containerRegistry.Register<IAspnetuserrolesViewService, AspnetuserrolesViewService>();
+            containerRegistry.Register<IAspnetuserViewService, AspnetuserViewService>();
+
+        }
+````
+#### dependency injection of ViewModels:
