@@ -164,6 +164,13 @@ Here is a result:
              {"LitAuthorView", 6 },
              {"LitManuscriptView", 7 },
              {"LitBookView", 8 },
+             {"aspnetdashboardView", 9 },
+             {"aspnetmodelView", 10 },
+             {"aspnetroleView", 11 },
+             {"aspnetrolemaskView", 12 },
+             {"aspnetuserView", 13 },
+             {"aspnetusermaskView", 14 },
+             {"aspnetuserrolesView", 15 },
         };
         Dictionary<string, int> Dashboards = new Dictionary<string, int>()
         {
