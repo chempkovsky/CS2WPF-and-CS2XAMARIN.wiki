@@ -44,7 +44,7 @@ This presentation explains how to create projects **for the client and server si
   - Enter “CommonInterfacesClassLibrary” for the Project name
   - Click “Create”
 #### Preliminary result.
-![DB structure](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img04rmX01.png)
+![DB structure](https://github.com/chempkovsky/CS2WPF-and-CS2XAMARIN/master/img/img04rmX01.png)
 #### Creating C# project for Common Wpf Custom Controls (Client side).
   - Run Visual Studio
   - Open “XamarinDemo” solution
