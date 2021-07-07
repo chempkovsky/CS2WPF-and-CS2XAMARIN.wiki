@@ -49,25 +49,30 @@ This presentation explains how to create projects **for the client and server si
   - Select ".Net Standard 2.0"
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX03.png)
   - Click “Create”
-#### Creating C# project for Common Wpf Custom Controls (Client side).
+#### Creating C# project for Common Xamarin Custom Controls (Client side).
   - Run Visual Studio
   - Open “XamarinDemo” solution
   - In the Solution Explorer right-click "ClientProjects/Shared"-folder of the solution node and select “Add New Project”-menu item
-  - In the dialog select “**Wpf custom control library (Net Framework)**” and click “next”
-  - Enter “CommonWpfCustomControlLibrary” for the Project name
+  - In the dialog select “**Class library (.Net Standard or .Net Core)**” and click “next”
+  - Enter “CommonCustomControlLibrary” for the Project name
+  - Click “Next”
+  - Select ".Net Standard 2.0"
   - Click “Create”
-#### Creating C# project for Common Wpf User Controls (Client side).
+#### Creating C# project for Common Xamarin User Controls (Client side).
   - Run Visual Studio
   - Open “XamarinDemo” solution
   - In the Solution Explorer right-click "ClientProjects/Shared"-folder of the solution node and select “Add New Project”-menu item
-  - In the dialog select “**Wpf User control library (Net Framework)**” and click “next”
-  - Enter “CommonWpfUserControlLibrary” for the Project name
+  - In the dialog select “**Class library (.Net Standard or .Net Core)**” and click “next”
+  - Enter “CommonUserControlLibrary” for the Project name
+  - Click “Next”
+  - Select ".Net Standard 2.0"
   - Click “Create”
 #### Creating C# project for Common Services Prism Module (Client side).
   - Run Visual Studio
   - Open “XamarinDemo” solution
   - In the Solution Explorer right-click "ClientProjects/Shared"-folder of the solution node and select “Add New Project”-menu item
-  - In the dialog select “**Prism module (Wpf)**” and click “next”
+  - In the dialog select “**Prism module (Xamarin)**” and click “next”
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX04.png)
   - Enter “CommonServicesPrismModule” for the Project name
   - Click “Create”
 #### Creating C# project for Model Interfaces (Client side).
