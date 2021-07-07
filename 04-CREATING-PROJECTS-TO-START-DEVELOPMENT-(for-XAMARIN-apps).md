@@ -113,7 +113,7 @@ This presentation explains how to create projects **for the client and server si
   - Select Platforms
   - Select "Dryloc" and click "Create project"-button
 #### Preliminary result.
-![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX07.png)
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX07a.png)
 ## PREPARATION STEPS AFTER CREATING PROJECTS (Client side).
 - Step #1:
     - Run Visual Studio 2019
