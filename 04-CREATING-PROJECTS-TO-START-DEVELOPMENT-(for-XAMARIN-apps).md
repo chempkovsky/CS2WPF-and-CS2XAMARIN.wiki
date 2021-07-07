@@ -171,6 +171,13 @@ This presentation explains how to create projects **for the client and server si
     - The result should be as follows:
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX12.png)
 
+- Step #7:
+    - Open the “XamarinDemo” solution
+    - right click "ModelInterfacesClassLibrary"-project and select "Manage Nuget package"
+    - install "Newtonsoft.Json"
+    - install "System.ComponentModel.Annotations"
+    - The result should be as follows:
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX13.png)
 
 - Step #6:
     - Open the “XamarinDemo” solution
