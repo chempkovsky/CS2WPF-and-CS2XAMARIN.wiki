@@ -153,9 +153,14 @@ This presentation explains how to create projects **for the client and server si
 - Step #5:
     - Run Visual Studio 2019
     - Open the “XamarinDemo” solution, which is located in the folder:
-        - C:\Development\XamarinDemo
-    - Remove "UserControl1.xaml" from project:
-    - CommonWpfUserControlLibrary
+    - right click "CommonCustomControlLibrary"-project and select "Manage Nuget package"
+    - install "dotMorten.Xamarin.Forms.AutoSuggestBox"
+    - install "Xamarin.Essentials.Interfaces"
+    - install "Xamarin.Forms"
+    - add reference onto "CommonInterfacesClassLibrary"
+    - The result should be as follows:
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX11.png)
+
 - Step #6:
     - Open the “XamarinDemo” solution
     - Add reference to
