@@ -220,7 +220,7 @@ This presentation explains how to create projects **for the client and server si
   - Dm02Context for Entities Framework DB Context Classes
   - Dm03Views for Views (or ViewModels)
   - Dm04WebApp for Web-Api services
-#### Creating Blank Solution.
+#### Creating Blank Solution (if you start from the server side).
   - Run Visual Studio
   - Click File/New/Project menu item
   - In the dialog select “**Blank Solution**” and click “next”
