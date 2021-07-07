@@ -179,6 +179,18 @@ This presentation explains how to create projects **for the client and server si
     - The result should be as follows:
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX13.png)
 
+- Step #8:
+    - Open the “XamarinDemo” solution
+    - right click "CommonServicesPrismModule"-project and select "Manage Nuget package"
+    - install "Xamarin.Forms" (already installed)
+    - install "Prism.Forms" (already installed)
+    - install "Prism.Forms.Regions"
+    - add reference onto "CommonUserControlLibrary"
+    - The result should be as follows:
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX14.png)
+
+
+
 - Step #6:
     - Open the “XamarinDemo” solution
     - Add reference to
