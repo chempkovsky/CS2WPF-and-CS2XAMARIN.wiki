@@ -45,6 +45,9 @@ This presentation explains how to create projects **for the client and server si
   - In the dialog select “**Class library (.Net Standard or .Net Core)**” and click “next”
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX02.png)
   - Enter “CommonInterfacesClassLibrary” for the Project name
+  - Click “Next”
+  - Select ".Net Standard 2.0"
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX03.png)
   - Click “Create”
 #### Creating C# project for Common Wpf Custom Controls (Client side).
   - Run Visual Studio
