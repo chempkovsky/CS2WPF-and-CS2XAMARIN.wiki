@@ -79,32 +79,39 @@ This presentation explains how to create projects **for the client and server si
   - Run Visual Studio
   - Open “XamarinDemo” solution
   - In the Solution Explorer right-click "ClientProjects/Shared"-folder of the solution node and select “Add New Project”-menu item
-  - In the dialog select “**Class library (.Net Framework)**” and click “next”
+  - In the dialog select “**Class library (.Net Standard or .Net Core)**” and click “next”
   - Enter “ModelInterfacesClassLibrary” for the Project name
+  - Click “Next”
+  - Select ".Net Standard 2.0"
   - Click “Create”
+
+
 #### Creating C# project for Model Services Prism Module (Client side).
   - Run Visual Studio
   - Open “XamarinDemo” solution
   - In the Solution Explorer right-click "ClientProjects/Models"-folder of the solution node and select “Add New Project”-menu item
-  - In the dialog select “**Prism module (Wpf)**” and click “next”
+  - In the dialog select “**Prism module (Xamarin)**” and click “next”
   - Enter “ModelServicesPrismModule” for the Project name
   - Click “Create”
 #### Creating C# project for Feature Services Prism Module (Client side).
   - Run Visual Studio
   - Open “XamarinDemo” solution
   - In the Solution Explorer right-click "ClientProjects/Models"-folder of the solution node and select “Add New Project”-menu item
-  - In the dialog select “**Prism module (Wpf)**” and click “next”
+  - In the dialog select “**Prism module (Xamarin)**” and click “next”
   - Enter “FeatureServicesPrismModule” for the Project name
   - Click “Create”
 #### Creating C# project for Prism Demo App (Client side).
   - Run Visual Studio
   - Open “XamarinDemo” solution
   - In the Solution Explorer right-click "ClientProjects"-folder of the solution node and select “Add New Project”-menu item
-  - In the dialog select “**Prism blank app (Wpf)**” and click “next”
+  - In the dialog select “**Prism blank app (Xamarin Forms)**” and click “next”
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX05.png)
   - Enter “PrismDemoApp” for the Project name
   - Click “Create”
   - "Prism Project Wizard"-dialog will be shown
-  - Select "Unity" and click "Create project"-button
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX06.png)
+  - Select Platforms
+  - Select "Dryloc" and click "Create project"-button
 ## PREPARATION STEPS AFTER CREATING PROJECTS (Client side).
 - Step #1:
     - Run Visual Studio 2019
