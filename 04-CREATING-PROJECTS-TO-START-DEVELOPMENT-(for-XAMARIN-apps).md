@@ -163,6 +163,17 @@ This presentation explains how to create projects **for the client and server si
 
 - Step #6:
     - Open the “XamarinDemo” solution
+    - right click "CommonUserControlLibrary"-project and select "Manage Nuget package"
+    - install "Xamarin.Forms"
+    - install "Prism.Forms"
+    - install "Prism.Forms.Regions"
+    - add reference onto "CommonCustomControlLibrary"
+    - The result should be as follows:
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX12.png)
+
+
+- Step #6:
+    - Open the “XamarinDemo” solution
     - Add reference to
         - System.ComponentModel.DataAnnotations
     - to each project:
