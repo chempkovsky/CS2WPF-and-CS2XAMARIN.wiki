@@ -121,7 +121,9 @@ This presentation explains how to create projects **for the client and server si
         - C:\Development\XamarinDemo
     - Remove "Class1.cs" from each project:
     - CommonInterfacesClassLibrary
+    - CommonUserControlLibrary
     - ModelInterfacesClassLibrary
+    - CommonCustomControlLibrary
 - Step #2:
     - Run Visual Studio 2019
     - Open the “XamarinDemo” solution, which is located in the folder:
@@ -134,8 +136,11 @@ This presentation explains how to create projects **for the client and server si
     - Run Visual Studio 2019
     - Open the “XamarinDemo” solution, which is located in the folder:
         - C:\Development\XamarinDemo
-    - Remove "CustomControl1.cs" from project:
-    - CommonWpfCustomControlLibrary
+    - Right Click Solution Node and select "Manage NuGet Packages"
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX08.png)
+    - Check "Select All Packages"
+    - Click "Update"
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX09.png)
 - Step #4:
     - Run Visual Studio 2019
     - Open the “XamarinDemo” solution, which is located in the folder:
