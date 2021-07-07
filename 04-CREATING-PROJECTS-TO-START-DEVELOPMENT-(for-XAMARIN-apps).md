@@ -33,7 +33,7 @@ This presentation explains how to create projects **for the client and server si
   - name the folder as "Shared"
 #### Creating "ClientProjects/Models" Solution folder.
   - Run Visual Studio
-  - Open “WpfDemo” solution
+  - Open “XamarinDemo” solution
   - In the Solution Explorer right-click "ClientProjects"-folder of the solution node and select “Add New Project”-menu item
   - name the folder as "Models"
 #### Creating C# project for Common Interfaces (Client side).
