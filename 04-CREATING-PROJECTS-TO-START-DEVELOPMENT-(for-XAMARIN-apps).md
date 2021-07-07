@@ -42,7 +42,8 @@ This presentation explains how to create projects **for the client and server si
   - Run Visual Studio
   - Open “XamarinDemo” solution
   - In the Solution Explorer right-click "ClientProjects/Shared"-folder of the solution node and select “Add New Project”-menu item
-  - In the dialog select “**Class library (.Net Framework)**” and click “next”
+  - In the dialog select “**Class library (.Net Standard or .Net Core)**” and click “next”
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX02.png)
   - Enter “CommonInterfacesClassLibrary” for the Project name
   - Click “Create”
 #### Creating C# project for Common Wpf Custom Controls (Client side).
