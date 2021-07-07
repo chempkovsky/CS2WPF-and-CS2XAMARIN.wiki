@@ -144,8 +144,12 @@ This presentation explains how to create projects **for the client and server si
 - Step #4:
     - Run Visual Studio 2019
     - Open the “XamarinDemo” solution, which is located in the folder:
-        - C:\Development\XamarinDemo
-    - In the "Themes/Generic.xaml"-file of "CommonWpfCustomControlLibrary"-project remove Style definition of CustomControl1.cs
+    - right click "CommonInterfacesClassLibrary"-project and select "Manage Nuget package"
+    - install "Xamarin.Forms"
+    - install "Newtonsoft.Json"
+    - The result should be as follows:
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX10.png)
+
 - Step #5:
     - Run Visual Studio 2019
     - Open the “XamarinDemo” solution, which is located in the folder:
