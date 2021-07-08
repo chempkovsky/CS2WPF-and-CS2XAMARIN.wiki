@@ -94,6 +94,9 @@ This presentation explains how to create projects **for the client and server si
   - Click “Create”
   - "Prism Project Wizard"-dialog will be shown
   - Select "Unity" and click "Create project"-button
+#### Preliminary result.
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmW01.png)
+
 ## PREPARATION STEPS AFTER CREATING PROJECTS (Client side).
 - Step #1:
     - Run Visual Studio 2019
