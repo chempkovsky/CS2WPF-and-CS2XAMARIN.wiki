@@ -233,7 +233,7 @@ This presentation explains how to create projects **for the client and server si
     - Add Folder: "Resources"
     - Add Folder: "Fonts" into "Resources"-folder
     - Download "MaterialIcons-Regular.ttf" and copy this file into "Fonts"-folder
-    - Change change "build action" to "Embedded resource"
+    - Change "build action" to "Embedded resource"
     - The result should be as follows:
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX18.png)
      
