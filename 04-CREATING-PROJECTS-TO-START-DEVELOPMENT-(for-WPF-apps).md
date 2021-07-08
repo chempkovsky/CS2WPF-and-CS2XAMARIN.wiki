@@ -98,6 +98,16 @@ This presentation explains how to create projects **for the client and server si
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmW01.png)
 
 ## PREPARATION STEPS AFTER CREATING PROJECTS (Client side).
+- Step #0:
+    - Run Visual Studio 2019
+    - Open the “XamarinDemo” solution, which is located in the folder:
+        - C:\Development\XamarinDemo
+    - Right Click Solution Node and select "Manage NuGet Packages"
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmW02.png)
+    - Check "Select All Packages"
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmW03.png)
+    - Click "Update"
+
 - Step #1:
     - Run Visual Studio 2019
     - Open the “WpfDemo” solution, which is located in the folder:
