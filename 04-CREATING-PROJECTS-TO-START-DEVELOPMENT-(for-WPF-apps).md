@@ -218,6 +218,12 @@ This presentation explains how to create projects **for the client and server si
         - PresentationCore
     - to each project:
         - CommonInterfacesClassLibrary
+- Step #15:
+    - Open the “WpfDemo” solution
+      - Open "ModelServicesPrismModuleModule.cs"-file of "ModelServicesPrismModule"-project 
+        - Remove deprecated "using xxx;"-operators
+      - Open "FeatureServicesPrismModuleModule.cs"-file of "FeatureServicesPrismModule"-project 
+        - Remove deprecated "using xxx;"-operators
 
 ## Creating C# projects for the Server side.
 - CS2WPF is solution level tool. So, let's create four projects, one for each type of object (**Only for cross-project demonstration**):
