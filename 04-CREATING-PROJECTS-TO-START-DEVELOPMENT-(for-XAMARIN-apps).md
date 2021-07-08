@@ -227,6 +227,17 @@ This presentation explains how to create projects **for the client and server si
     - The result should be as follows:
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX17.png)
 
+- Step #12:
+    - Open the “XamarinDemo” solution
+    - Open "CommonCustomControlLibrary"-project 
+    - Add Folder: "Resources"
+    - Add Folder: "Fonts" into "Resources"-folder
+    - Download "MaterialIcons-Regular.ttf" and copy this file into "Fonts"-folder
+    - Change change "build action" to "Embedded resource"
+    - The result should be as follows:
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX18.png)
+     
+
 ## Creating C# projects for the Server side.
 - CS2WPF is solution level tool. So, let's create four projects, one for each type of object (**Only for cross-project demonstration**):
   - Dm01Entity for Entities Framework Entity classes
