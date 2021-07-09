@@ -130,8 +130,11 @@ This presentation explains how to create projects **for the client and server si
         - C:\Development\XamarinDemo
     - Remove "ViewModels" and "Views" folders from each project:
     - FeatureServicesPrismModule
+      - In addition, modify "FeatureServicesPrismModuleModule.cs"-file of the FeatureServicesPrismModule-project. Remove invalid "using"-operators and registrations.
     - ModelServicesPrismModule
+      - In addition, modify "ModelServicesPrismModuleModule.cs"-file of the ModelServicesPrismModule-project. Remove invalid "using"-operators and registrations.
     - CommonServicesPrismModule
+      - In addition, modify "CommonServicesPrismModuleModule.cs"-file of the CommonServicesPrismModule-project. Remove invalid "using"-operators and registrations.
 - Step #3:
     - Run Visual Studio 2019
     - Open the “XamarinDemo” solution, which is located in the folder:
