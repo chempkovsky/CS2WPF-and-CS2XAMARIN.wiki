@@ -227,7 +227,7 @@ This presentation explains how to create projects **for the client and server si
     - The result should be as follows:
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX17.png)
 
-- Step #12:
+- Step #13:
     - Open the “XamarinDemo” solution
     - Open "CommonCustomControlLibrary"-project 
     - Add Folder: "Resources"
@@ -237,6 +237,20 @@ This presentation explains how to create projects **for the client and server si
     - The result should be as follows:
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/img04rmX18.png)
      
+- Step #14:
+    - Open the “XamarinDemo” solution
+    - right click "PrismDemoApp.Android"-project and select "Manage Nuget package"
+    - add reference onto "CommonCustomControlLibrary"
+
+- Step #15:
+    - Open the “XamarinDemo” solution
+    - right click "PrismDemoApp.iOS"-project and select "Manage Nuget package"
+    - add reference onto "CommonCustomControlLibrary"
+
+- Step #16:
+    - Open the “XamarinDemo” solution
+    - right click "PrismDemoApp.UWP"-project and select "Manage Nuget package"
+    - add reference onto "CommonCustomControlLibrary"
 
 ## Creating C# projects for the Server side.
 - CS2WPF is solution level tool. So, let's create four projects, one for each type of object (**Only for cross-project demonstration**):
