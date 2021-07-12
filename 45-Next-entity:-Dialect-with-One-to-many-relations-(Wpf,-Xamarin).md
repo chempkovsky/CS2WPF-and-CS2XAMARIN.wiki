@@ -1,5 +1,5 @@
 According to the Database structure 
-(https://github.com/chempkovsky/CS2WPF/wiki/05-database-structure-for-which-we-are-creating-the-application)
+(https://github.com/chempkovsky/CS2WPF-and-CS2XAMARIN/wiki/05-database-structure-for-which-we-are-creating-sample-application)
 
 And according to the rules defined in the article "06 Development Process Cycle"
 (https://github.com/chempkovsky/CS2WPF/wiki/06-The-development-process-cycle)
