@@ -18,7 +18,7 @@ Let's continue with Language
 - Step #2:
   - Open LitLanguage file and modify the body of the class as it is shown on the slide
 
-````csharp
+```csharp
     public class LitLanguage
     {
         //[Key]
