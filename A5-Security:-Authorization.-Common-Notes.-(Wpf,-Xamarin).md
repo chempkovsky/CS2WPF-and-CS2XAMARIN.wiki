@@ -2,7 +2,7 @@
   - Securing Web Api services using the [Authorize] and [Role] attributes on the server side is easy. (We are not discussing this here as Microsoft explains it in detail in their documentation)
   - Client side security is cosmetic protection, but it improves the user experience. We do not display forms / pages for which Web Api services are prohibited for the current user.
 
-### Note: In all next artcles we discuss the "client side security" (or "cosmetic protection"). Again in all next articles "Authorization" means "cosmetic Authorization" or "Client Side Authorization".
+### Note: In all next articles we discuss the "client side security" (or "cosmetic protection"), i.e. in all next articles "Authorization" means "cosmetic Authorization" or "Client Side Authorization".
 
 - Authorization is turned off by default. 
 Open AppGlblSettingsService.cs-file of the CommonServicesPrismModule-project and go to GetViewModelMask() and GetDashBrdMask()-methods. The first line of code turns off the Authorization. 
