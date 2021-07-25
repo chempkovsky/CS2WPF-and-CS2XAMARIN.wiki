@@ -15,11 +15,23 @@
         }
 ````
 - Add definition In the `connectionStrings` of the Web.config-file of the Dm04WebApp.csproj-project
+  - For Wpf
 ````xml
   <connectionStrings>
     ...
     <add name="AspNetBmConnection"
-         connectionString="Data Source=SRV2016SQL2019;Initial Catalog=MaterialAspNetBitMasks;Persist Security Info=True;User ID=sa;Password=YOUR_PASSWORD"
+         connectionString="Data Source=SRV2016SQL2019;Initial Catalog=WpfAspNetBitMasks;Persist Security Info=True;User ID=sa;Password=YOUR_PASSWORD"
+         providerName="System.Data.SqlClient" />
+    ...
+  </connectionStrings>
+````
+  - For Xamarin
+
+````xml
+  <connectionStrings>
+    ...
+    <add name="AspNetBmConnection"
+         connectionString="Data Source=SRV2016SQL2019;Initial Catalog=XamarinAspNetBitMasks;Persist Security Info=True;User ID=sa;Password=YOUR_PASSWORD"
          providerName="System.Data.SqlClient" />
     ...
   </connectionStrings>
