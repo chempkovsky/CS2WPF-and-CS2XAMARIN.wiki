@@ -48,11 +48,6 @@ Or for Xamarin
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8s05.png)
 
-Or for Xamarin
-
-![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8sX05.png)
-
-
 - With `Checkedrole` component for 'aspnetrolemaskView' bitmasks
   - For EmpRole-Role check all dashboards
   - Click Save button when you checked all checkboxes for EmpRole-Role
@@ -61,7 +56,8 @@ Or for Xamarin
 
 Or for Xamarin
 
-![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8sX06.png)
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8sX05.png)
+
 
 - With `Checkedrole` component for 'aspnetrolemaskView' bitmasks
   - For GuestRole-Role check Select for all models
@@ -70,12 +66,11 @@ Or for Xamarin
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8s07.png)
 
+
+- With `Checkedrole` component for 'aspnetrolemaskView' bitmasks
+  - For GuestRole-Role Uncheck all dashboards
+  - Click Save button when you checked all checkboxes for GuestRole-Role
+
 Or for Xamarin
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8sX06.png)
-
-
-- With `Checkedrole` component for 'aspnetrolemaskView' bitmasks
-  - For EmpRole-Role check all dashboards
-  - Click Save button when you checked all checkboxes for EmpRole-Role
-
