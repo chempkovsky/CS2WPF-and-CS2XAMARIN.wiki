@@ -151,7 +151,7 @@ Open "AppGlblSettingsSrvc\AppGlblSettingsService.cs"-file of "CommonServicesPris
 ### Repeat all the steps for `aspnetchckdbcontext`-DBContext.
 Do not forget to define correct values for `currentId` and `startFromId` vars before generating the code.
 
-Here is a result:
+Here is a result Wpf:
 ````csscript
         Dictionary<string, int> Views = new Dictionary<string, int>()
         {
@@ -180,10 +180,50 @@ Here is a result:
         };
 ````
 
-Server side: 
+Here is a result Xamarin:
+
+````csscript
+        Dictionary<string, int> Views = new Dictionary<string, int>()
+        {
+             {"LitGenreView", 0 },
+             {"LitEditionView", 1 },
+             {"LitCountryView", 2 },
+             {"LitLanguageView", 3 },
+             {"LitDialectView", 4 },
+             {"LitPublisherView", 5 },
+             {"LitAuthorView", 6 },
+             {"LitManuscriptView", 7 },
+             {"LitBookView", 8 },
+             {"aspnetdashboardView", 9 },
+             {"aspnetmodelView", 10 },
+             {"aspnetroleView", 11 },
+             {"aspnetuserView", 12 },
+             {"aspnetrolemaskView", 13 },
+             {"aspnetusermaskView", 14 },
+             {"aspnetuserrolesView", 15 },
+        };
+        Dictionary<string, int> Dashboards = new Dictionary<string, int>()
+        {
+            {"Ftr01FtrUserControl", 0},
+            {"Ftr2FtrUserControl", 1},
+            {"AdminRolesFtrUserControl", 2},
+            {"AdminUsersFtrUserControl", 3},
+        };
+````
+
+
+Server side Wpf: 
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B6s07.png)
 
 and
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B6s08.png)
+
+Server side Xamarin: 
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B6sX07.png)
+
+and
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B6sX08.png)
