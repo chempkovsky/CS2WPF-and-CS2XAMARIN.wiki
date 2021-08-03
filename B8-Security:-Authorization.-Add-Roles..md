@@ -3,7 +3,13 @@
   - EmpRole
   - GuestRole
 
+- Wpf
+
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8s01.png)
+
+- Xamarin
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8sX01.png)
 
 - With `lform` component for 'aspnetrolemaskView' add three vectors of masks: One for each role
   - AdmRole
@@ -11,7 +17,12 @@
   - GuestRole
 - Each added vector must be vector of zeros.
 
+- Wpf
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8s02.png)
+
+- Xamarin
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8sX02.png)
 
 - With `Checkedrole` component for 'aspnetrolemaskView' bitmasks
   - For AdmRole-Role check Add, Update, Delete, Select for all models
@@ -25,6 +36,11 @@
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8s04.png)
 
+Or for Xamarin
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8sX04.png)
+
+
 - With `Checkedrole` component for 'aspnetrolemaskView' bitmasks
   - For EmpRole-Role check Add, Update, Select for all models
   - Delete must be unchecked
@@ -32,11 +48,20 @@
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8s05.png)
 
+Or for Xamarin
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8sX05.png)
+
+
 - With `Checkedrole` component for 'aspnetrolemaskView' bitmasks
   - For EmpRole-Role check all dashboards
   - Click Save button when you checked all checkboxes for EmpRole-Role
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8s06.png)
+
+Or for Xamarin
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8sX06.png)
 
 - With `Checkedrole` component for 'aspnetrolemaskView' bitmasks
   - For GuestRole-Role check Select for all models
@@ -44,6 +69,11 @@
   - Click Save button when you checked all checkboxes for GuestRole-Role
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8s07.png)
+
+Or for Xamarin
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8sX06.png)
+
 
 - With `Checkedrole` component for 'aspnetrolemaskView' bitmasks
   - For EmpRole-Role check all dashboards
