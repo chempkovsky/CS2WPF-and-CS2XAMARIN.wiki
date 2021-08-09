@@ -39,6 +39,9 @@ GRANT ALL PRIVILEGES ON *.* TO 'rt'@'%' WITH GRANT OPTION;
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgD01s04.png)
 
 #### Modify Web.config (and App.config)
+- read an article
+https://dev.mysql.com/doc/connector-net/en/connector-net-entityframework60.html
+
 - Web.config:
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgD01s05.png)
