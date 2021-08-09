@@ -74,3 +74,8 @@ Or for Xamarin
 Or for Xamarin
 
 ![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8sX06.png)
+
+
+Xamarin Summary
+
+![picture](https://github.com/chempkovsky/CS2WPF/blob/master/img/imgwiki0B8sX07.png)
