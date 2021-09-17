@@ -81,6 +81,7 @@ CREATE TABLE `aspnetusers` (
   `AccessFailedCount` int(11) NOT NULL,
   `UserName` varchar(256) NOT NULL,
   PRIMARY KEY (`Id`)
+  UNIQUE KEY `UNIQ_AspNetUsersUserName` (`UserName`)
 );
 
 CREATE TABLE `aspnetuserclaims` (
