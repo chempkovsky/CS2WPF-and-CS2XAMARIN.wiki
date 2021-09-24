@@ -1,4 +1,4 @@
-- The following attributes are used by the Wizards to create Typescript files
+- The following attributes are used by the Wizards:
     - Display
     - Required
     - StringLength
