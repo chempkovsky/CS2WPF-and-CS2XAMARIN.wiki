@@ -52,7 +52,7 @@ Security has two aspects: Authentication and Authorization
 </details>
 
 - on the **fourth page** 
-  - select **`WebApiAspNetRoleService.cs.t4`-script**
+  - select **`WebApiAspNetRoleService.Core.cs.t4`-script**
   - click `Next`-button
 - on the **fifth page** 
   - click `Save`-button
@@ -84,7 +84,7 @@ Security has two aspects: Authentication and Authorization
 </details>
 
 - on the **fourth page** 
-  - select **`WebApiAspNetUserService.cs.t4`-script**
+  - select **`WebApiAspNetUserService.Core.cs.t4`-script**
   - click `Next`-button
 - on the **fifth page** 
   - click `Save`-button
@@ -100,7 +100,7 @@ Security has two aspects: Authentication and Authorization
 </details>
 
 - on the **fourth page** 
-  - select **`WebApiAspNetUserMasksService.cs.t4`-script**
+  - select **`WebApiAspNetUserMasksService.Core.cs.t4`-script**
   - click `Next`-button
 - on the **fifth page** 
   - click `Save`-button
@@ -116,7 +116,7 @@ Security has two aspects: Authentication and Authorization
 </details>
 
 - on the **fourth page** 
-  - select **`WebApiAspNetUserPermsService.cs.t4`-script**
+  - select **`WebApiAspNetUserPermsService.Core.cs.t4`-script**
   - click `Next`-button
 - on the **fifth page** 
   - click `Save`-button
@@ -132,7 +132,7 @@ Security has two aspects: Authentication and Authorization
 </details>
 
 - on the **fourth page** 
-  - select **`WebApiAspNetUserRolesService.cs.t4`-script**
+  - select **`WebApiAspNetUserRolesService.Core.cs.t4`-script**
   - click `Next`-button
 - on the **fifth page** 
   - click `Save`-button
