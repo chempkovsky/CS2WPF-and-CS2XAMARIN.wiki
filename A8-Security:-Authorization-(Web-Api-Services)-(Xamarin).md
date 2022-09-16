@@ -12,7 +12,7 @@
 Security has two aspects: Authentication and Authorization
 
 ### Steps required to accomplish the task
-- In the [article 105](https://github.com/chempkovsky/CS82ANGULAR/wiki/105-Security:-Server-Side-Authorization.-Views.) we imported the definitions of the Views.
+- In the [article A7](https://github.com/chempkovsky/CS2WPF-and-CS2XAMARIN/wiki/A7-Security:-Authorization-(ViewModels-or-DTO-classes)-(Xamarin)) we imported the definitions of the Views.
   - The Import Action copies not only the View settings but WebApi service as well
 - **Note:** In all the cases before current article we did apply `DefaultWebApiService.Core.cs.t4` or `DefaultWebApiServiceWithMassTransit.Core.cs.t4` scripts to generate the code. For some Views in this article will apply other t4-scrips.
   - Please, pay special attention to the t4-script which will be used for the Security Views
