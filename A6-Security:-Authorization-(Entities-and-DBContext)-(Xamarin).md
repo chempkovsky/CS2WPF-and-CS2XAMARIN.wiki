@@ -52,15 +52,15 @@ As a result you will obtain the following C# files
 - aspnetrolemask.cs
 - aspnetuser.cs [dummy(mock) class]
 - aspnetusermask.cs [dummy(mock) class]
-- aspnetuserroles.cs [dummy(mock) class]
 - aspnetuserperms.cs
+- aspnetuserroles.cs [dummy(mock) class]
 
 and one Db context C# file
-- aspnetchckdbcontext.cs [generated with aspnetdbcontext.cs.t4-script]
+- aspnetchckdbcontext.cs [generated with 00150-AspNetDbContextDev.Xamarin.json-batch]
 
 
 ### Note 2:
-Except **00150-AspNetDbContextDev.Xamarin.json** there is another script: **00160-AspNetDbContextProd.Xamarin.json**. The last script must be executed right after defining generating ViewModels.
+Except **00150-AspNetDbContextDev.Xamarin.json** there is another script: **00160-AspNetDbContextProd.Xamarin.json**. The last script must be executed right after defining generating ViewModels(or DTO).
 
 ### Note 3: 
 - Some of the objects have been marked as dummy(mock) class. Here is a list.
@@ -69,4 +69,4 @@ Except **00150-AspNetDbContextDev.Xamarin.json** there is another script: **0016
   - 00420-aspnetuserroles.cs [dummy(mock) class]
   - 00430-aspnetusermask.cs [dummy(mock) class]
 
-**After generating ViewModels these four classes should be removed from the project.**
+**After generating ViewModels(or DTO) these four classes should be removed from the project.**
