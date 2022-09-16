@@ -40,7 +40,7 @@ Security has two aspects: Authentication and Authorization
 
 ## Creating Developer Edition of DbContext for Authorization
 - Step 1: Right click "AspNetMaskSecurity"-folder of Dm02Context-project and select "Wpf form Wizard". 
-- Repeat steps 2-5 of the [Creating Entities for  Authorization](#Creating-Entities-for-Authorization) paragraph
+- Repeat steps 2-5 of the [Creating Developer Edition of Entities for Authorization](#Creating-Developer-Edition-of-Entities-for-Authorization) paragraph
 - Step 6: In "Batch action" dialog, select **"00150-AspNetDbContextDev.Xamarin.json"**-script and click start-button. Make sure that "Errors"-panel is empty and close the Wizard.
 
 
